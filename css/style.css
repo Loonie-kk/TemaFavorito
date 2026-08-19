@@ -1,0 +1,24 @@
+body{
+    background-color: #800080;
+}
+
+#titulo{
+    color: burlywood;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    font-weight: 400;
+}
+
+.detalhe1{
+    color: rgb(42, 0, 72);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: medium;
+    line-height: normal;
+}
+
+.detalhe2{
+    color: rgb(86, 0, 114, 10);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: medium;
+    line-height: normal;
+}
