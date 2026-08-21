@@ -1,24 +1,45 @@
 body{
-    background-color: #800080;
+    background-color: #812981;
 }
 
-#titulo{
+#titulo1{
     color: burlywood;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 40px;
-    font-weight: 400;
+    font-family: "Pacifico",cursive;
+    font-weight:400;
+    font-style: normal;
 }
+
+#titulo2{
+    color: rgb(222, 184, 135);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+} 
+ /* Foi dificil fazer o rank por que eu escuto quase todos os estilos de musica */
 
 .detalhe1{
-    color: rgb(42, 0, 72);
-    font-family: 'Courier New', Courier, monospace;
+    color: rgb(70, 27, 105);
+    font-family: "Pacific", cursive;
     font-size: medium;
     line-height: normal;
 }
 
 .detalhe2{
-    color: rgb(86, 0, 114, 10);
-    font-family: 'Courier New', Courier, monospace;
+    color: rgb(222, 184, 135, 10);
+    font-family: "Pacific", cursive;
     font-size: medium;
+    line-height: normal;
+}
+
+.detalhe3{
+    color: rgb(222, 184, 135);
+    font-family: "Pacific", cursive;
+    font-size: medium;
+    line-height: normal;
+}
+.detalhe4{
+    color: rgb(222, 184, 135);
+    font-family: "Pacific", cursive;
+    font-size: large;
     line-height: normal;
 }
